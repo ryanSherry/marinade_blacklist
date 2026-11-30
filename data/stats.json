@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:32:14Z",
+  "generated_at": "2026-11-30T05:19:27Z",
   "source": "https://validator-bonds-api.marinade.finance/protected-events",
   "epoch_range": [
     807,
@@ -14,15 +14,15 @@
     "hard": 0,
     "soft": 1
   },
-  "rehabilitated_count": 49,
+  "rehabilitated_count": 50,
   "historical_counts": {
     "total": 125,
-    "active": 50,
-    "inactive": 75,
+    "active": 51,
+    "inactive": 74,
     "hard": 67,
     "soft": 58
   },
-  "blacklisted_stake_sol": 274557.05,
+  "blacklisted_stake_sol": 280618.77,
   "blacklisted_total_slashed_sol": 1.17,
   "historical_total_slashed_sol": 8383.36
 }
