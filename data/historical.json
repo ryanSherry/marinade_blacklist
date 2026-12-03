@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T06:22:32Z",
+  "generated_at": "2026-12-03T08:31:08Z",
   "source": "https://validator-bonds-api.marinade.finance/protected-events",
   "note": "Every validator that has ever been slashed by Marinade for blacklist/risk reasons, including those that have since been deregistered (is_active=false).  For current routing-relevant decisions use blacklist.json \u2014 this file is the full audit trail.",
   "epoch_range": [
     807,
-    1101
+    1102
   ],
   "counts": {
     "total": 126,
-    "active": 49,
-    "inactive": 77,
+    "active": 50,
+    "inactive": 76,
     "hard": 67,
     "soft": 59
   },
@@ -18,9 +18,9 @@
       "vote_account": "A11pGbZDE8fPNZgiqDjoST6v3QMdhzZ3r8W5YahCKtS5",
       "validator_identity": "Mwz8VgAEnPtfqS62r3ixrFiMJwnNfEwR141CGnsTo5k",
       "severity": "soft",
-      "slashed_lamports": 23332417298,
-      "slashed_sol": 23.3324,
-      "event_count": 23,
+      "slashed_lamports": 25533721871,
+      "slashed_sol": 25.5337,
+      "event_count": 24,
       "epochs_by_reason": {
         "BondRiskFee": [
           960,
@@ -45,14 +45,15 @@
           1052,
           1055,
           1100,
-          1101
+          1101,
+          1102
         ]
       },
       "reasons": [
         "BondRiskFee"
       ],
       "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1101,
+      "last_slashed_epoch": 1102,
       "slashed_epochs": [
         960,
         961,
@@ -76,13 +77,71 @@
         1052,
         1055,
         1100,
-        1101
+        1101,
+        1102
       ],
       "still_blacklisted": true,
       "epochs_since_last_slash": 0,
-      "current_stake_sol": 80953.2582,
+      "current_stake_sol": 55454.3304,
       "commission_pct": 0,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "DPhzpiNGU9C6576uLsNSHmdi2AxwxpjMsRdh2iVC4TPh",
+      "validator_identity": "7Nu9ckgtjobZ3MkbadGFKEvRymYuah9HmcxiUJKMM9NB",
+      "severity": "soft",
+      "slashed_lamports": 16065253117,
+      "slashed_sol": 16.0653,
+      "event_count": 16,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          961,
+          962,
+          963,
+          988,
+          989,
+          990,
+          991,
+          1006,
+          1007,
+          1062,
+          1063,
+          1064,
+          1065,
+          1066,
+          1102
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 1102,
+      "slashed_epochs": [
+        960,
+        961,
+        962,
+        963,
+        988,
+        989,
+        990,
+        991,
+        1006,
+        1007,
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1102
+      ],
+      "still_blacklisted": true,
+      "epochs_since_last_slash": 0,
+      "current_stake_sol": 164490.2555,
+      "commission_pct": 0,
+      "last_vote_slot": 476904697,
       "is_active": true
     },
     {
@@ -111,10 +170,10 @@
         993
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 108,
-      "current_stake_sol": 354391.3597,
+      "epochs_since_last_slash": 109,
+      "current_stake_sol": 354442.816,
       "commission_pct": 0,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -156,10 +215,10 @@
         1100
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 1,
-      "current_stake_sol": 290520.9911,
+      "epochs_since_last_slash": 2,
+      "current_stake_sol": 290843.5835,
       "commission_pct": 0,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -205,10 +264,10 @@
         1082
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 19,
-      "current_stake_sol": 298223.1219,
+      "epochs_since_last_slash": 20,
+      "current_stake_sol": 309183.9151,
       "commission_pct": 5,
-      "last_vote_slot": 476466087,
+      "last_vote_slot": 476904694,
       "is_active": true
     },
     {
@@ -232,10 +291,10 @@
         807
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
+      "epochs_since_last_slash": 295,
       "current_stake_sol": 58244.1222,
       "commission_pct": 100,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -259,10 +318,10 @@
         807
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
+      "epochs_since_last_slash": 295,
       "current_stake_sol": 13539.1049,
       "commission_pct": 100,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -306,10 +365,10 @@
         1097
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 4,
-      "current_stake_sol": 191050.6294,
+      "epochs_since_last_slash": 5,
+      "current_stake_sol": 192218.5227,
       "commission_pct": 5,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -341,10 +400,10 @@
         1040
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 61,
-      "current_stake_sol": 490.7019,
+      "epochs_since_last_slash": 62,
+      "current_stake_sol": 490.7355,
       "commission_pct": 5,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -386,10 +445,10 @@
         1040
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 61,
-      "current_stake_sol": 8.9855,
-      "commission_pct": 10,
-      "last_vote_slot": 476466093,
+      "epochs_since_last_slash": 62,
+      "current_stake_sol": 13.8057,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -413,10 +472,10 @@
         946
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 155,
-      "current_stake_sol": 471549.2035,
+      "epochs_since_last_slash": 156,
+      "current_stake_sol": 471652.8468,
       "commission_pct": 0,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -446,10 +505,10 @@
         1100
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 1,
-      "current_stake_sol": 436263.7074,
+      "epochs_since_last_slash": 2,
+      "current_stake_sol": 454334.1503,
       "commission_pct": 0,
-      "last_vote_slot": 476466093,
+      "last_vote_slot": 476904701,
       "is_active": true
     },
     {
@@ -473,10 +532,10 @@
         946
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 155,
-      "current_stake_sol": 145477.6718,
+      "epochs_since_last_slash": 156,
+      "current_stake_sol": 146549.755,
       "commission_pct": 5,
-      "last_vote_slot": 476466086,
+      "last_vote_slot": 476904694,
       "is_active": true
     },
     {
@@ -512,10 +571,10 @@
         986
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 115,
-      "current_stake_sol": 160478.6593,
+      "epochs_since_last_slash": 116,
+      "current_stake_sol": 160552.8024,
       "commission_pct": 5,
-      "last_vote_slot": 476466087,
+      "last_vote_slot": 476904694,
       "is_active": true
     },
     {
@@ -545,2539 +604,11 @@
         998
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 103,
-      "current_stake_sol": 112079.7929,
+      "epochs_since_last_slash": 104,
+      "current_stake_sol": 113848.8648,
       "commission_pct": 5,
-      "last_vote_slot": 476466092,
+      "last_vote_slot": 476904701,
       "is_active": true
-    },
-    {
-      "vote_account": "GzjMbJQDVuBLFY69QwhhjDGDy2o5Q6nswXMuVTCWEFnp",
-      "validator_identity": "CZanBzZHFzrGY5qKzaX3CNhJ5smHEMTWFFnoeUi4J6dr",
-      "severity": "soft",
-      "slashed_lamports": 24390125178,
-      "slashed_sol": 24.3901,
-      "event_count": 16,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          964,
-          973,
-          974,
-          976,
-          977,
-          978,
-          985,
-          987,
-          988,
-          989,
-          997,
-          998,
-          1005
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1005,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        964,
-        973,
-        974,
-        976,
-        977,
-        978,
-        985,
-        987,
-        988,
-        989,
-        997,
-        998,
-        1005
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 96,
-      "current_stake_sol": 177299.3443,
-      "commission_pct": 5,
-      "last_vote_slot": 476466092,
-      "is_active": true
-    },
-    {
-      "vote_account": "ErvMUdtMC7AX55zKdYSyy4DnWNCrTsWn5GwprSG7ocnx",
-      "validator_identity": "BNtHBLo1L2vAG7PBQ6mJvWz7GqVPxBnioXsY2Gjtubrg",
-      "severity": "soft",
-      "slashed_lamports": 23870708883,
-      "slashed_sol": 23.8707,
-      "event_count": 10,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1018,
-          1020,
-          1021,
-          1022,
-          1023,
-          1024,
-          1025,
-          1026,
-          1073,
-          1074
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1018,
-      "last_slashed_epoch": 1074,
-      "slashed_epochs": [
-        1018,
-        1020,
-        1021,
-        1022,
-        1023,
-        1024,
-        1025,
-        1026,
-        1073,
-        1074
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 27,
-      "current_stake_sol": 141712.1553,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "5s3vajJvaAbabQvxFdiMfg14y23b2jvK6K2Mw4PYcYK",
-      "validator_identity": "8h831APNLqSunofNt2rfyHpuo4hnnJiLoPo8Yt5JQwaz",
-      "severity": "soft",
-      "slashed_lamports": 20018378155,
-      "slashed_sol": 20.0184,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1018
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1018,
-      "last_slashed_epoch": 1018,
-      "slashed_epochs": [
-        1018
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 83,
-      "current_stake_sol": 509595.474,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "242yMU95HFBsubQPoHc4yv4gcbmYSyUUHSFzbGDt6RYt",
-      "validator_identity": "2T9NfUEDBcFUGGX3GgguMboJaGTe9eZMGemptqXMnvzR",
-      "severity": "soft",
-      "slashed_lamports": 19262025195,
-      "slashed_sol": 19.262,
-      "event_count": 3,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1059,
-          1081,
-          1100
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1059,
-      "last_slashed_epoch": 1100,
-      "slashed_epochs": [
-        1059,
-        1081,
-        1100
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 1,
-      "current_stake_sol": 199271.7962,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "5DnWqsJceNamPNNUpMnVr1XQ8anSxcj9TXRD5Rn52prJ",
-      "validator_identity": "TopjgY7N1fJdnW89S9fX6t7LF61nspgXGL1NpgAKhDG",
-      "severity": "soft",
-      "slashed_lamports": 19173655160,
-      "slashed_sol": 19.1737,
-      "event_count": 9,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          995,
-          1000,
-          1003,
-          1004,
-          1014,
-          1020,
-          1021,
-          1022,
-          1081
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 995,
-      "last_slashed_epoch": 1081,
-      "slashed_epochs": [
-        995,
-        1000,
-        1003,
-        1004,
-        1014,
-        1020,
-        1021,
-        1022,
-        1081
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 20,
-      "current_stake_sol": 70942.5356,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "DPhzpiNGU9C6576uLsNSHmdi2AxwxpjMsRdh2iVC4TPh",
-      "validator_identity": "7Nu9ckgtjobZ3MkbadGFKEvRymYuah9HmcxiUJKMM9NB",
-      "severity": "soft",
-      "slashed_lamports": 14978534320,
-      "slashed_sol": 14.9785,
-      "event_count": 15,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          963,
-          988,
-          989,
-          990,
-          991,
-          1006,
-          1007,
-          1062,
-          1063,
-          1064,
-          1065,
-          1066
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1066,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        963,
-        988,
-        989,
-        990,
-        991,
-        1006,
-        1007,
-        1062,
-        1063,
-        1064,
-        1065,
-        1066
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 35,
-      "current_stake_sol": 162690.3793,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "3jkJVgfz1zrHSy6YLK6g96eTj49kCnDj2i8AbbKLZhkk",
-      "validator_identity": "vtav4QSdUYDbCbFGczVv2YxxKsoJUiTwm5JoJUV5HRi",
-      "severity": "soft",
-      "slashed_lamports": 12775750966,
-      "slashed_sol": 12.7758,
-      "event_count": 5,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          1097,
-          1098
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1098,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        1097,
-        1098
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 3,
-      "current_stake_sol": 70629.1967,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "9rwCwfL74J6AfgKbVK7s7jjMqngvHtiBcV1WTNXN8hLa",
-      "validator_identity": "svsD6T44XJnuXQWB15sy1pBxxruzrFy8rR7gXy8Jsj3",
-      "severity": "soft",
-      "slashed_lamports": 10832787070,
-      "slashed_sol": 10.8328,
-      "event_count": 17,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1039,
-          1040,
-          1041,
-          1042,
-          1043,
-          1044,
-          1045,
-          1046,
-          1047,
-          1048,
-          1049,
-          1050,
-          1051,
-          1052,
-          1053,
-          1054,
-          1055
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1039,
-      "last_slashed_epoch": 1055,
-      "slashed_epochs": [
-        1039,
-        1040,
-        1041,
-        1042,
-        1043,
-        1044,
-        1045,
-        1046,
-        1047,
-        1048,
-        1049,
-        1050,
-        1051,
-        1052,
-        1053,
-        1054,
-        1055
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 46,
-      "current_stake_sol": 114032.3575,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "2wUhcnViyzstvWmk7NAboKtjbFbqJPo4BvFBV37dacLc",
-      "validator_identity": "HnwMGBAw5PxaX56eSYc969MorEy2NzEMPLkmBkdnJmeq",
-      "severity": "soft",
-      "slashed_lamports": 10684934534,
-      "slashed_sol": 10.6849,
-      "event_count": 9,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          995,
-          998,
-          999,
-          1000,
-          1004,
-          1005,
-          1006,
-          1051,
-          1052
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 995,
-      "last_slashed_epoch": 1052,
-      "slashed_epochs": [
-        995,
-        998,
-        999,
-        1000,
-        1004,
-        1005,
-        1006,
-        1051,
-        1052
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 49,
-      "current_stake_sol": 164103.914,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "BBzWbWp6WzmoMMCKrHhcAnqSWYdFqVLyn6qNebcX44yo",
-      "validator_identity": "Je6ckvDiPr7zKz49JVXFuhXRFLS3W57WnksbS2G8tbP",
-      "severity": "soft",
-      "slashed_lamports": 10179757762,
-      "slashed_sol": 10.1798,
-      "event_count": 2,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1068,
-          1080
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1068,
-      "last_slashed_epoch": 1080,
-      "slashed_epochs": [
-        1068,
-        1080
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 21,
-      "current_stake_sol": 303439.9265,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "6cvBCfFXugkTqgSFVPvzhoWaLbhHWvZfSsZadWP5rryR",
-      "validator_identity": "6NDen7aDi65apHo8m1Vea4nuS6LyjQeM6pDNqcW4Q5Pg",
-      "severity": "soft",
-      "slashed_lamports": 8655980844,
-      "slashed_sol": 8.656,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 960,
-      "slashed_epochs": [
-        960
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 141,
-      "current_stake_sol": 124647.8509,
-      "commission_pct": 5,
-      "last_vote_slot": 476466087,
-      "is_active": true
-    },
-    {
-      "vote_account": "GakAanHMN4dYY8rMKL1e6uUKjNJj2nN2sENFaxzdMEBm",
-      "validator_identity": "9dH6wfdJVgnDcbCUjT8rkmejAzTnGQaFarmLfvBYXANK",
-      "severity": "soft",
-      "slashed_lamports": 7564149330,
-      "slashed_sol": 7.5641,
-      "event_count": 7,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1003,
-          1004,
-          1005,
-          1006,
-          1007,
-          1008,
-          1009
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1003,
-      "last_slashed_epoch": 1009,
-      "slashed_epochs": [
-        1003,
-        1004,
-        1005,
-        1006,
-        1007,
-        1008,
-        1009
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 92,
-      "current_stake_sol": 145875.4894,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "GkwAKTia6y2PkYpfYF52PT7ux1g5H3BpfqptpyJcK3vG",
-      "validator_identity": "BVHwHvRNwt8eM1x7cmfrEdhrbZAdWiFe9FnEFGhGuUTR",
-      "severity": "soft",
-      "slashed_lamports": 7405338969,
-      "slashed_sol": 7.4053,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1100
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1100,
-      "last_slashed_epoch": 1100,
-      "slashed_epochs": [
-        1100
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 1,
-      "current_stake_sol": 226844.1143,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "FwLsjPJdnSiuCvs1NXyR1cV6Sw5GRE6Lj2s1gZ9NNTmv",
-      "validator_identity": "HMWXfjaeSHhww1wvdBhqhHVP9v96mFB4LJ9xP2MXbDGH",
-      "severity": "soft",
-      "slashed_lamports": 7290040888,
-      "slashed_sol": 7.29,
-      "event_count": 7,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          978,
-          979,
-          980,
-          982,
-          983,
-          984,
-          985
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 978,
-      "last_slashed_epoch": 985,
-      "slashed_epochs": [
-        978,
-        979,
-        980,
-        982,
-        983,
-        984,
-        985
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 116,
-      "current_stake_sol": 177780.7952,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "ExYX8UKQTCf2VPtV9jbfqikeTV6tPfhzauJ896o91wtj",
-      "validator_identity": "5ysfTZ42VT1TjnjzQShZSrix7wdVtjXwssocSeYKDs5d",
-      "severity": "soft",
-      "slashed_lamports": 5993316447,
-      "slashed_sol": 5.9933,
-      "event_count": 5,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          963,
-          964
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 964,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        963,
-        964
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 137,
-      "current_stake_sol": 97654.377,
-      "commission_pct": 0,
-      "last_vote_slot": 476466086,
-      "is_active": true
-    },
-    {
-      "vote_account": "7Eg46UwGgsufXdd9C9kF27UAyD2t4VdmCdVTtPFoqxCy",
-      "validator_identity": "EydLxzdWfD434DDxZYXkTcajvK5VKH7p6CofEDCRUkJ4",
-      "severity": "soft",
-      "slashed_lamports": 3680346370,
-      "slashed_sol": 3.6803,
-      "event_count": 3,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1003,
-          1004,
-          1005
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1003,
-      "last_slashed_epoch": 1005,
-      "slashed_epochs": [
-        1003,
-        1004,
-        1005
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 96,
-      "current_stake_sol": 166205.5161,
-      "commission_pct": 5,
-      "last_vote_slot": 476466087,
-      "is_active": true
-    },
-    {
-      "vote_account": "SFund7s2YPS7iCu7W2TobbuQEpVEAv9ZU7zHKiN1Gow",
-      "validator_identity": "SFundNVpuWk89g211WKUZGkuu4BsKSp7PbnmRsPZLos",
-      "severity": "soft",
-      "slashed_lamports": 2161177513,
-      "slashed_sol": 2.1612,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1074
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1074,
-      "last_slashed_epoch": 1074,
-      "slashed_epochs": [
-        1074
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 27,
-      "current_stake_sol": 52644.7686,
-      "commission_pct": 5,
-      "last_vote_slot": 476466087,
-      "is_active": true
-    },
-    {
-      "vote_account": "Ha8d5UUJUmEVHh2mLitaihGxQJeU6GfGx5FwBenEJCxN",
-      "validator_identity": "GHQsq6bAdgooi998uKhwdzFubsJ7R3SuhTE9gJ83gctU",
-      "severity": "soft",
-      "slashed_lamports": 1980288051,
-      "slashed_sol": 1.9803,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1021
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1021,
-      "last_slashed_epoch": 1021,
-      "slashed_epochs": [
-        1021
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 80,
-      "current_stake_sol": 108531.808,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "EnRcbgr5r7EUS2P35szncy6TW6eWA9UQiU3yQRCDbh2P",
-      "validator_identity": "DP9iBgK9c7tJYb83KhxQMFNc1LXYu7nE7EhWpEzQnjmg",
-      "severity": "soft",
-      "slashed_lamports": 1701936760,
-      "slashed_sol": 1.7019,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 960,
-      "slashed_epochs": [
-        960
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 141,
-      "current_stake_sol": 109214.0758,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "R2D2vs3bJwpNF2ejaB6UW1JdCZ5VstuAmuwxDuUUWNj",
-      "validator_identity": "R2D2imoV8nXk1ngT9v4dEK65We4uLNyUarTBdWbFruq",
-      "severity": "soft",
-      "slashed_lamports": 1527596735,
-      "slashed_sol": 1.5276,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          988
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 988,
-      "last_slashed_epoch": 988,
-      "slashed_epochs": [
-        988
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 113,
-      "current_stake_sol": 83490.5771,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "J6KaKtLRj7eQGuVVL2CAz1AS9kDxsrmej9QbYkEtsiAD",
-      "validator_identity": "5ghoFEVrsXeAPB6SUmBpZ2xq3KvHEjNMeSaBnxEBXkHV",
-      "severity": "soft",
-      "slashed_lamports": 1362699778,
-      "slashed_sol": 1.3627,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1061
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1061,
-      "last_slashed_epoch": 1061,
-      "slashed_epochs": [
-        1061
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 40,
-      "current_stake_sol": 17487.7277,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "sagasJDjjAHND4hien3bbo5xXkzCT5Ss6nKjyUJ45aw",
-      "validator_identity": "SaGAgdkowooXBrHihpmE8gsjf1dUG7n5SqnyJxYFnXJ",
-      "severity": "soft",
-      "slashed_lamports": 1254615471,
-      "slashed_sol": 1.2546,
-      "event_count": 4,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          999,
-          1000,
-          1001,
-          1002
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 999,
-      "last_slashed_epoch": 1002,
-      "slashed_epochs": [
-        999,
-        1000,
-        1001,
-        1002
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 99,
-      "current_stake_sol": 91227.6761,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "89DXJe6XTDASsmyXJoPyRetLq1csRj9N2Bwn67fNvYGt",
-      "validator_identity": "5fSQdv4zsAJNx6RKpGho6sL6rY6a8nziaqcmwaRJB9NE",
-      "severity": "soft",
-      "slashed_lamports": 1254539916,
-      "slashed_sol": 1.2545,
-      "event_count": 2,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1050,
-          1051
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1050,
-      "last_slashed_epoch": 1051,
-      "slashed_epochs": [
-        1050,
-        1051
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 50,
-      "current_stake_sol": 114482.6243,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "mnvkHm47ZmRKoSWuQZAfXLRiDPiKCq8PWkMWrp1Wwqe",
-      "validator_identity": "grptonHnt7YSmJokGK9TJJTBXDT8ca4LSWMHCCfzzPa",
-      "severity": "soft",
-      "slashed_lamports": 1173954827,
-      "slashed_sol": 1.174,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1099
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1099,
-      "last_slashed_epoch": 1099,
-      "slashed_epochs": [
-        1099
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 2,
-      "current_stake_sol": 282796.775,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "D3QPJm7BDzzPeRG51YZSEz3LfV7GvFNu9NkcibzURxuj",
-      "validator_identity": "3s97yjq2MhoPVPC3U9VeE3Z5S643Pweovg88ysvrQPw5",
-      "severity": "soft",
-      "slashed_lamports": 1153595134,
-      "slashed_sol": 1.1536,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1006
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1006,
-      "last_slashed_epoch": 1006,
-      "slashed_epochs": [
-        1006
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 95,
-      "current_stake_sol": 210482.1582,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "6SF5cmEXFFEmnFd5BwM4J6NkZhh3WfPkgmqdoAGjLLPX",
-      "validator_identity": "7Nn8qBJey7vXtVFMNBbbuN8UkujU8Y6nWzbHVGuf49yV",
-      "severity": "soft",
-      "slashed_lamports": 1139247957,
-      "slashed_sol": 1.1392,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1061
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1061,
-      "last_slashed_epoch": 1061,
-      "slashed_epochs": [
-        1061
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 40,
-      "current_stake_sol": 83901.1103,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "3vwstewNgWAwN2uyuJduoZVVhmiwvAbwCxrjeJG6bASy",
-      "validator_identity": "MBVyz9s72WSfUmbr1S8fgHjDJQkPs1Q4Wxi6A2Mees9",
-      "severity": "soft",
-      "slashed_lamports": 1092936061,
-      "slashed_sol": 1.0929,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1016
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1016,
-      "last_slashed_epoch": 1016,
-      "slashed_epochs": [
-        1016
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 85,
-      "current_stake_sol": 175217.6081,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "8zuMRTXThoPTTPLLvaiKiJshLLCqGMt9BdRjjCL19xBc",
-      "validator_identity": "4k6wgP5WPBKQpsFGtzuXNrjcTE2fKWLj17nDvFeG5zSF",
-      "severity": "soft",
-      "slashed_lamports": 816211033,
-      "slashed_sol": 0.8162,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1063
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1063,
-      "last_slashed_epoch": 1063,
-      "slashed_epochs": [
-        1063
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 38,
-      "current_stake_sol": 308068.1043,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "647eBPzfDqmSVEg5cQofnjzeFr7PfwvHcDEcb22JWA5X",
-      "validator_identity": "BCJN2vZFAHDYmufBDcbD5UAQHSyerXfc6UQkgX3mSWuh",
-      "severity": "soft",
-      "slashed_lamports": 739571817,
-      "slashed_sol": 0.7396,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1058
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1058,
-      "last_slashed_epoch": 1058,
-      "slashed_epochs": [
-        1058
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 43,
-      "current_stake_sol": 40138.7371,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "9FZWpUMfXZ3993g2BfqSFg7xcx9iUCxQwKeYzr2WQCM1",
-      "validator_identity": "BuonuQoAR74GoMwCFhxKWVWWSGGt2wfbNmQ3cizaJ97G",
-      "severity": "soft",
-      "slashed_lamports": 728821265,
-      "slashed_sol": 0.7288,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1016
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1016,
-      "last_slashed_epoch": 1016,
-      "slashed_epochs": [
-        1016
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 85,
-      "current_stake_sol": 97618.6217,
-      "commission_pct": 5,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "PineDoC593nrX16W8ZLWfF5Evb6otv7fRfZMLjPAHe3",
-      "validator_identity": "Pid6HQnMCFb9izqX9i7X6ePdUPieGmjHoPxC1Jfooix",
-      "severity": "soft",
-      "slashed_lamports": 715196637,
-      "slashed_sol": 0.7152,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          1010
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 1010,
-      "last_slashed_epoch": 1010,
-      "slashed_epochs": [
-        1010
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 91,
-      "current_stake_sol": 190829.2834,
-      "commission_pct": 5,
-      "last_vote_slot": 476466086,
-      "is_active": true
-    },
-    {
-      "vote_account": "EtMSc3MvcDXUr6ChK5GxyFVwTxYA3zqP5XzjE9jwKvSV",
-      "validator_identity": "EBk678aQvc3cUkfGyoehfw21JQfJXjmWuBeopYc89RSV",
-      "severity": "soft",
-      "slashed_lamports": 591674227,
-      "slashed_sol": 0.5917,
-      "event_count": 4,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          998,
-          999,
-          1000,
-          1001
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 998,
-      "last_slashed_epoch": 1001,
-      "slashed_epochs": [
-        998,
-        999,
-        1000,
-        1001
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 100,
-      "current_stake_sol": 72292.0467,
-      "commission_pct": 5,
-      "last_vote_slot": 476466087,
-      "is_active": true
-    },
-    {
-      "vote_account": "5AC692spnjbegP7ttCXJEzUe8S81sLYsqJd8Ae6Zv1xU",
-      "validator_identity": "AS4i8EXUZnPbmNT5ZXmoTEbrXQrbFoReiWwwFB43Ds5z",
-      "severity": "hard",
-      "slashed_lamports": 54501566,
-      "slashed_sol": 0.0545,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          841
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 841,
-      "last_slashed_epoch": 841,
-      "slashed_epochs": [
-        841
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 260,
-      "current_stake_sol": 9407.8044,
-      "commission_pct": 100,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "EogKVYgic8LKAuV1kR9nRqJaS5zpwCvSMfqoehzmAMpK",
-      "validator_identity": "2abwQG3v2xRemFxRszVHSfnjJNe9zu5X8duKgxjyLeaK",
-      "severity": "hard",
-      "slashed_lamports": 27253364,
-      "slashed_sol": 0.0273,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": 89060.3594,
-      "commission_pct": 0,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "QodirbUG8AZQBWpHhPJPfjj1xg4AaQUZCVVtwT8YfPi",
-      "validator_identity": "UZBmptMjMSQEPKm4WyUkJeAuvZSqTuNK3cQCKFqJcXT",
-      "severity": "hard",
-      "slashed_lamports": 14867716,
-      "slashed_sol": 0.0149,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          836
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 836,
-      "last_slashed_epoch": 836,
-      "slashed_epochs": [
-        836
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 265,
-      "current_stake_sol": 24944.98,
-      "commission_pct": 99,
-      "last_vote_slot": 476466093,
-      "is_active": true
-    },
-    {
-      "vote_account": "GhBWWed6j9tXLEnKiw9CVDHyQCYunAVGnssrbYxbBmFm",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 310042641065,
-      "slashed_sol": 310.0426,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "4jx1b7HCN9nCxygP3hruC85BxcYndhxby4hkNexuHvxT",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 270133346107,
-      "slashed_sol": 270.1333,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "2qD6yvLwy3ckWxsS1iQwrkCjLgcvH1u9PLu5m9KRRn5x",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 255525410175,
-      "slashed_sol": 255.5254,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "D5f7o3RH7wCqPRg4RCEiDfoNPFXGw1iJCnZJ1r2aktQB",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 201093588407,
-      "slashed_sol": 201.0936,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "36ExtPWGy6yWfiVTpBt3R2qNATHJFvrcDJqEAMMwqkvh",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 201015996416,
-      "slashed_sol": 201.016,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "5wZc6LkEaFTPi1Bi3kaEB5DEqmWKtmEWgXKR5RTZJ89f",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 200804369671,
-      "slashed_sol": 200.8044,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "7wEZ2S26s5dvEM3h87pp1KyrEfpUJKXr6GZ9ntvmv122",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 200360460886,
-      "slashed_sol": 200.3605,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "DDNbTVcWEFmCGP8yFbGdTWsB8evcF2Hcc2gSN9bFqudn",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 200215013796,
-      "slashed_sol": 200.215,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "f4ucVoumj9DJ4Ab5rtpVpwQUS2m4798JZT1HUmEq86q",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 199377914327,
-      "slashed_sol": 199.3779,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "1CsAW6GED6KuxT6XY7V2mSWtykPueF4CigpVhYapHXm",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 198453073500,
-      "slashed_sol": 198.4531,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "3yNMX6UpPT3dRSkxKGMc5Vki3j4CvbvHPLe6Wmr4rXSX",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 196522339477,
-      "slashed_sol": 196.5223,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "9KV7keQVrYdB8fEbnQLNNbx5wbnWNLT1FvRcBVTewYYx",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 191354730251,
-      "slashed_sol": 191.3547,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "2hcC4jcHk99ozzhiMXNSeqN55LkywXrnYG3wRTfgYTtg",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 189237687275,
-      "slashed_sol": 189.2377,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "9jmvcGEGNq83FqzJrRVHoRX6sDc3MFbg8PeKyCGwzKgm",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 184130850681,
-      "slashed_sol": 184.1309,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "8mzuvcZsWFgvG78fCC8ECwwyrSpMRN7rTLhBmGyaeoap",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 182894486185,
-      "slashed_sol": 182.8945,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "7cPztttFu6zHWvHqnGPRhxvGrmoMdzm75Lsn2yTbHbi2",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 174339906508,
-      "slashed_sol": 174.3399,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "FEnfQxYvCDTCX6KXssDJaNoS7E1CgCnTUQEGpd6mFVhj",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 174015858525,
-      "slashed_sol": 174.0159,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "A1taSaBJrLMrqfWsPESYDujnZv5yD7bF35LjXoyNXhzN",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 169915925398,
-      "slashed_sol": 169.9159,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "HAK7iPgQTFwqEzPfVrRDbG5epFdk1dsA9qQexytsDoes",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 167049271164,
-      "slashed_sol": 167.0493,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "FPjq7vB2V3TiseJJSPsp47UWSfT4AwvKjiU7GEro7bX9",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 166605040263,
-      "slashed_sol": 166.605,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "DUCKsGEPEdNv9QeskPNwoJdWgAXjxUFrkNDEKjAnLWyY",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 161742369788,
-      "slashed_sol": 161.7424,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "9fgw3MScN9xDUTLZJaiqTBF9BmoASJGWmJCdUKSjzsXs",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 161035312544,
-      "slashed_sol": 161.0353,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "2NS9Jo3WJvxz6K1vnMdFVsVQXBLZZounC5w8n8AEHDCy",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 160750132516,
-      "slashed_sol": 160.7501,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "2sWtnefPHSWVX1g3rAVBCwjLxRAKWqrUdMSTSHEccQmt",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 160689610441,
-      "slashed_sol": 160.6896,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "2Gife8andd4BkEbT5CncpriPxmQYqbspDh8cXkN6RUSH",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 152067040620,
-      "slashed_sol": 152.067,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "D3wscqsBCJGFzzoB7dB7wQfJzSEFVzu8Rxugfnfk7rdm",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 130219133366,
-      "slashed_sol": 130.2191,
-      "event_count": 7,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          962,
-          965,
-          966,
-          996,
-          1006,
-          1031
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1031,
-      "slashed_epochs": [
-        960,
-        962,
-        965,
-        966,
-        996,
-        1006,
-        1031
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 70,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "773eL4qyoHUi6s3pWWEWTnaYXELNs4nY5deMevpSF5YE",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 128195642752,
-      "slashed_sol": 128.1956,
-      "event_count": 8,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          966,
-          967,
-          975,
-          976,
-          978,
-          979,
-          980,
-          981
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 966,
-      "last_slashed_epoch": 981,
-      "slashed_epochs": [
-        966,
-        967,
-        975,
-        976,
-        978,
-        979,
-        980,
-        981
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 120,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "GZw27T4rCYcmzVG8tYqkQ29Hw2Gg4oQ3Z7PtqoQ5TmoV",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 125684189018,
-      "slashed_sol": 125.6842,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "GioetmC79nLRnN7VDfHaq8coWAEFPJKu9py59uUqdV5U",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 124537386689,
-      "slashed_sol": 124.5374,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "FFtxperdjsVboFKQdXgsyat8gvuAi87Y8arFTh7f5w33",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 120392954242,
-      "slashed_sol": 120.393,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "AJTwC1Y3e7DRXPij3ZehavvugoL5hUfW6vhQzeYYu2JC",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 120099565803,
-      "slashed_sol": 120.0996,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "FrZFg51tqjvreAsWrzCkhL77cRR2xmhTWCUA4s9T5Kcb",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 118857742521,
-      "slashed_sol": 118.8577,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "DM8eVQwKYpFUq4MAC1XEeZMjV4T34LfvGkK9vca55GaY",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 105217161630,
-      "slashed_sol": 105.2172,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "AjdEzodq5LpRA63AtQaiHyTLDfjTkr6csrtYWiSDPjaK",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 101597722179,
-      "slashed_sol": 101.5977,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "Cn9bZCGSYN57GsTfJ5YLCy8HMejHZqrBQkv99eusJtEH",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 100891290777,
-      "slashed_sol": 100.8913,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "EArQ62dRx9zo2XUK6iBnGjsR8zjgRbFom47QrD8jnmQk",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 100335376863,
-      "slashed_sol": 100.3354,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          829
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 829,
-      "last_slashed_epoch": 829,
-      "slashed_epochs": [
-        829
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 272,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "5cwxevV9u1poNgfc1tKxMfEGX4oKt1DZNSHg48Umubm3",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 90748487711,
-      "slashed_sol": 90.7485,
-      "event_count": 13,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          962,
-          965,
-          966,
-          967,
-          980,
-          983,
-          985,
-          987,
-          989,
-          1014,
-          1036,
-          1038
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1038,
-      "slashed_epochs": [
-        960,
-        962,
-        965,
-        966,
-        967,
-        980,
-        983,
-        985,
-        987,
-        989,
-        1014,
-        1036,
-        1038
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 63,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "7sBYPueerpq3kKjmuimJkGr7jmiM8ZZ74pXPMEcBSxo5",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 88569309164,
-      "slashed_sol": 88.5693,
-      "event_count": 5,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          965,
-          966
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 966,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        965,
-        966
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 135,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "EGg6LTZDgV9CgpPZnpTTzmebSSyaH91cQ2eoiDxiJPvm",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 85955393706,
-      "slashed_sol": 85.9554,
-      "event_count": 10,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          962,
-          963,
-          965,
-          966,
-          967,
-          971,
-          973,
-          974,
-          975
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 975,
-      "slashed_epochs": [
-        960,
-        962,
-        963,
-        965,
-        966,
-        967,
-        971,
-        973,
-        974,
-        975
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 126,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "CdVHBthnsGiEX53cAG2cHrwsfZseUsQNYTm6By6qno4f",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 79728117349,
-      "slashed_sol": 79.7281,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          825
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 825,
-      "last_slashed_epoch": 825,
-      "slashed_epochs": [
-        825
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "H7JJ6aE73ufbUuDCZSQMxguQsj28XHe4VQyMk2hsVGoo",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 75266443843,
-      "slashed_sol": 75.2664,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "yrfQfUfsZechz1zqQyTRRz43czTZQidcrm4SNVWiDPi",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 69500884734,
-      "slashed_sol": 69.5009,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "D8aGMETy3q6ymADJs7YS81QY2qTQmptVox3iCfGDgSTA",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 62969577500,
-      "slashed_sol": 62.9696,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          807
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 807,
-      "last_slashed_epoch": 807,
-      "slashed_epochs": [
-        807
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "4v2os15BGgAnqiy76YvPmAywp5xKh9jfBPfnQGzUVc9c",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 54285758958,
-      "slashed_sol": 54.2858,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          808
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 808,
-      "last_slashed_epoch": 808,
-      "slashed_epochs": [
-        808
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "5eJQDSbgTZSEmH3zSWDEdAKgjavUUn9BkouCFNLz1x93",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 34324031244,
-      "slashed_sol": 34.324,
-      "event_count": 7,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          964,
-          965,
-          966,
-          967,
-          968,
-          969,
-          970
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 964,
-      "last_slashed_epoch": 970,
-      "slashed_epochs": [
-        964,
-        965,
-        966,
-        967,
-        968,
-        969,
-        970
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 131,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "4FsAxdHQ6HmFrDD7yCwsKNApuA67QYSCMoLAy3NfySxJ",
-      "validator_identity": null,
-      "severity": "soft",
-      "slashed_lamports": 29003433287,
-      "slashed_sol": 29.0034,
-      "event_count": 12,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          964,
-          965,
-          966,
-          967,
-          968,
-          973,
-          974,
-          975,
-          976,
-          977,
-          978
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 978,
-      "slashed_epochs": [
-        960,
-        964,
-        965,
-        966,
-        967,
-        968,
-        973,
-        974,
-        975,
-        976,
-        977,
-        978
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 123,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
-    },
-    {
-      "vote_account": "LvmTxRZAwJBtPuTSWU25UQBQu9N8TnsJJDemusfDDXB",
-      "validator_identity": null,
-      "severity": "hard",
-      "slashed_lamports": 25566613562,
-      "slashed_sol": 25.5666,
-      "event_count": 1,
-      "epochs_by_reason": {
-        "BlacklistPenalty": [
-          825
-        ]
-      },
-      "reasons": [
-        "BlacklistPenalty"
-      ],
-      "first_slashed_epoch": 825,
-      "last_slashed_epoch": 825,
-      "slashed_epochs": [
-        825
-      ],
-      "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
-      "current_stake_sol": null,
-      "commission_pct": null,
-      "last_vote_slot": null,
-      "is_active": false
     },
     {
       "vote_account": "DrKHZXtuGhuYbe5MfigvCXR7VFd3u2wxepXei8m2GsDE",
@@ -3140,10 +671,2483 @@
         1067
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 34,
-      "current_stake_sol": 30399.5773,
+      "epochs_since_last_slash": 35,
+      "current_stake_sol": 23909.7002,
       "commission_pct": 10,
-      "last_vote_slot": 476063999,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "GzjMbJQDVuBLFY69QwhhjDGDy2o5Q6nswXMuVTCWEFnp",
+      "validator_identity": "CZanBzZHFzrGY5qKzaX3CNhJ5smHEMTWFFnoeUi4J6dr",
+      "severity": "soft",
+      "slashed_lamports": 24390125178,
+      "slashed_sol": 24.3901,
+      "event_count": 16,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          961,
+          962,
+          964,
+          973,
+          974,
+          976,
+          977,
+          978,
+          985,
+          987,
+          988,
+          989,
+          997,
+          998,
+          1005
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 1005,
+      "slashed_epochs": [
+        960,
+        961,
+        962,
+        964,
+        973,
+        974,
+        976,
+        977,
+        978,
+        985,
+        987,
+        988,
+        989,
+        997,
+        998,
+        1005
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 97,
+      "current_stake_sol": 178616.9986,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "ErvMUdtMC7AX55zKdYSyy4DnWNCrTsWn5GwprSG7ocnx",
+      "validator_identity": "BNtHBLo1L2vAG7PBQ6mJvWz7GqVPxBnioXsY2Gjtubrg",
+      "severity": "soft",
+      "slashed_lamports": 23870708883,
+      "slashed_sol": 23.8707,
+      "event_count": 10,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1018,
+          1020,
+          1021,
+          1022,
+          1023,
+          1024,
+          1025,
+          1026,
+          1073,
+          1074
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1018,
+      "last_slashed_epoch": 1074,
+      "slashed_epochs": [
+        1018,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1073,
+        1074
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 28,
+      "current_stake_sol": 141817.8111,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "5s3vajJvaAbabQvxFdiMfg14y23b2jvK6K2Mw4PYcYK",
+      "validator_identity": "8h831APNLqSunofNt2rfyHpuo4hnnJiLoPo8Yt5JQwaz",
+      "severity": "soft",
+      "slashed_lamports": 20018378155,
+      "slashed_sol": 20.0184,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1018
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1018,
+      "last_slashed_epoch": 1018,
+      "slashed_epochs": [
+        1018
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 84,
+      "current_stake_sol": 511166.4466,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "242yMU95HFBsubQPoHc4yv4gcbmYSyUUHSFzbGDt6RYt",
+      "validator_identity": "2T9NfUEDBcFUGGX3GgguMboJaGTe9eZMGemptqXMnvzR",
+      "severity": "soft",
+      "slashed_lamports": 19262025195,
+      "slashed_sol": 19.262,
+      "event_count": 3,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1059,
+          1081,
+          1100
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1059,
+      "last_slashed_epoch": 1100,
+      "slashed_epochs": [
+        1059,
+        1081,
+        1100
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 2,
+      "current_stake_sol": 199340.5574,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "5DnWqsJceNamPNNUpMnVr1XQ8anSxcj9TXRD5Rn52prJ",
+      "validator_identity": "TopjgY7N1fJdnW89S9fX6t7LF61nspgXGL1NpgAKhDG",
+      "severity": "soft",
+      "slashed_lamports": 19173655160,
+      "slashed_sol": 19.1737,
+      "event_count": 9,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          995,
+          1000,
+          1003,
+          1004,
+          1014,
+          1020,
+          1021,
+          1022,
+          1081
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 995,
+      "last_slashed_epoch": 1081,
+      "slashed_epochs": [
+        995,
+        1000,
+        1003,
+        1004,
+        1014,
+        1020,
+        1021,
+        1022,
+        1081
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 21,
+      "current_stake_sol": 74117.3331,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "3jkJVgfz1zrHSy6YLK6g96eTj49kCnDj2i8AbbKLZhkk",
+      "validator_identity": "vtav4QSdUYDbCbFGczVv2YxxKsoJUiTwm5JoJUV5HRi",
+      "severity": "soft",
+      "slashed_lamports": 12775750966,
+      "slashed_sol": 12.7758,
+      "event_count": 5,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          961,
+          962,
+          1097,
+          1098
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 1098,
+      "slashed_epochs": [
+        960,
+        961,
+        962,
+        1097,
+        1098
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 4,
+      "current_stake_sol": 70714.4143,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "9rwCwfL74J6AfgKbVK7s7jjMqngvHtiBcV1WTNXN8hLa",
+      "validator_identity": "svsD6T44XJnuXQWB15sy1pBxxruzrFy8rR7gXy8Jsj3",
+      "severity": "soft",
+      "slashed_lamports": 10832787070,
+      "slashed_sol": 10.8328,
+      "event_count": 17,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1039,
+          1040,
+          1041,
+          1042,
+          1043,
+          1044,
+          1045,
+          1046,
+          1047,
+          1048,
+          1049,
+          1050,
+          1051,
+          1052,
+          1053,
+          1054,
+          1055
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1039,
+      "last_slashed_epoch": 1055,
+      "slashed_epochs": [
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 47,
+      "current_stake_sol": 115041.5442,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "2wUhcnViyzstvWmk7NAboKtjbFbqJPo4BvFBV37dacLc",
+      "validator_identity": "HnwMGBAw5PxaX56eSYc969MorEy2NzEMPLkmBkdnJmeq",
+      "severity": "soft",
+      "slashed_lamports": 10684934534,
+      "slashed_sol": 10.6849,
+      "event_count": 9,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          995,
+          998,
+          999,
+          1000,
+          1004,
+          1005,
+          1006,
+          1051,
+          1052
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 995,
+      "last_slashed_epoch": 1052,
+      "slashed_epochs": [
+        995,
+        998,
+        999,
+        1000,
+        1004,
+        1005,
+        1006,
+        1051,
+        1052
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 50,
+      "current_stake_sol": 165608.7595,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "BBzWbWp6WzmoMMCKrHhcAnqSWYdFqVLyn6qNebcX44yo",
+      "validator_identity": "Je6ckvDiPr7zKz49JVXFuhXRFLS3W57WnksbS2G8tbP",
+      "severity": "soft",
+      "slashed_lamports": 10179757762,
+      "slashed_sol": 10.1798,
+      "event_count": 2,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1068,
+          1080
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1068,
+      "last_slashed_epoch": 1080,
+      "slashed_epochs": [
+        1068,
+        1080
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 22,
+      "current_stake_sol": 303445.5739,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "6cvBCfFXugkTqgSFVPvzhoWaLbhHWvZfSsZadWP5rryR",
+      "validator_identity": "6NDen7aDi65apHo8m1Vea4nuS6LyjQeM6pDNqcW4Q5Pg",
+      "severity": "soft",
+      "slashed_lamports": 8655980844,
+      "slashed_sol": 8.656,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 960,
+      "slashed_epochs": [
+        960
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 142,
+      "current_stake_sol": 125318.0426,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "GakAanHMN4dYY8rMKL1e6uUKjNJj2nN2sENFaxzdMEBm",
+      "validator_identity": "9dH6wfdJVgnDcbCUjT8rkmejAzTnGQaFarmLfvBYXANK",
+      "severity": "soft",
+      "slashed_lamports": 7564149330,
+      "slashed_sol": 7.5641,
+      "event_count": 7,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1003,
+          1004,
+          1005,
+          1006,
+          1007,
+          1008,
+          1009
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1003,
+      "last_slashed_epoch": 1009,
+      "slashed_epochs": [
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 93,
+      "current_stake_sol": 152116.1954,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "GkwAKTia6y2PkYpfYF52PT7ux1g5H3BpfqptpyJcK3vG",
+      "validator_identity": "BVHwHvRNwt8eM1x7cmfrEdhrbZAdWiFe9FnEFGhGuUTR",
+      "severity": "soft",
+      "slashed_lamports": 7405338969,
+      "slashed_sol": 7.4053,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1100
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1100,
+      "last_slashed_epoch": 1100,
+      "slashed_epochs": [
+        1100
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 2,
+      "current_stake_sol": 226834.7824,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "FwLsjPJdnSiuCvs1NXyR1cV6Sw5GRE6Lj2s1gZ9NNTmv",
+      "validator_identity": "HMWXfjaeSHhww1wvdBhqhHVP9v96mFB4LJ9xP2MXbDGH",
+      "severity": "soft",
+      "slashed_lamports": 7290040888,
+      "slashed_sol": 7.29,
+      "event_count": 7,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          978,
+          979,
+          980,
+          982,
+          983,
+          984,
+          985
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 978,
+      "last_slashed_epoch": 985,
+      "slashed_epochs": [
+        978,
+        979,
+        980,
+        982,
+        983,
+        984,
+        985
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 117,
+      "current_stake_sol": 180745.9946,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "ExYX8UKQTCf2VPtV9jbfqikeTV6tPfhzauJ896o91wtj",
+      "validator_identity": "5ysfTZ42VT1TjnjzQShZSrix7wdVtjXwssocSeYKDs5d",
+      "severity": "soft",
+      "slashed_lamports": 5993316447,
+      "slashed_sol": 5.9933,
+      "event_count": 5,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          961,
+          962,
+          963,
+          964
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 964,
+      "slashed_epochs": [
+        960,
+        961,
+        962,
+        963,
+        964
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 138,
+      "current_stake_sol": 110155.6481,
+      "commission_pct": 0,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "7Eg46UwGgsufXdd9C9kF27UAyD2t4VdmCdVTtPFoqxCy",
+      "validator_identity": "EydLxzdWfD434DDxZYXkTcajvK5VKH7p6CofEDCRUkJ4",
+      "severity": "soft",
+      "slashed_lamports": 3680346370,
+      "slashed_sol": 3.6803,
+      "event_count": 3,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1003,
+          1004,
+          1005
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1003,
+      "last_slashed_epoch": 1005,
+      "slashed_epochs": [
+        1003,
+        1004,
+        1005
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 97,
+      "current_stake_sol": 165851.7557,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "SFund7s2YPS7iCu7W2TobbuQEpVEAv9ZU7zHKiN1Gow",
+      "validator_identity": "SFundNVpuWk89g211WKUZGkuu4BsKSp7PbnmRsPZLos",
+      "severity": "soft",
+      "slashed_lamports": 2161177513,
+      "slashed_sol": 2.1612,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1074
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1074,
+      "last_slashed_epoch": 1074,
+      "slashed_epochs": [
+        1074
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 28,
+      "current_stake_sol": 49985.8939,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "Ha8d5UUJUmEVHh2mLitaihGxQJeU6GfGx5FwBenEJCxN",
+      "validator_identity": "GHQsq6bAdgooi998uKhwdzFubsJ7R3SuhTE9gJ83gctU",
+      "severity": "soft",
+      "slashed_lamports": 1980288051,
+      "slashed_sol": 1.9803,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1021
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1021,
+      "last_slashed_epoch": 1021,
+      "slashed_epochs": [
+        1021
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 81,
+      "current_stake_sol": 110060.5023,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "EnRcbgr5r7EUS2P35szncy6TW6eWA9UQiU3yQRCDbh2P",
+      "validator_identity": "DP9iBgK9c7tJYb83KhxQMFNc1LXYu7nE7EhWpEzQnjmg",
+      "severity": "soft",
+      "slashed_lamports": 1701936760,
+      "slashed_sol": 1.7019,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 960,
+      "slashed_epochs": [
+        960
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 142,
+      "current_stake_sol": 110839.2084,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "R2D2vs3bJwpNF2ejaB6UW1JdCZ5VstuAmuwxDuUUWNj",
+      "validator_identity": "R2D2imoV8nXk1ngT9v4dEK65We4uLNyUarTBdWbFruq",
+      "severity": "soft",
+      "slashed_lamports": 1527596735,
+      "slashed_sol": 1.5276,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          988
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 988,
+      "last_slashed_epoch": 988,
+      "slashed_epochs": [
+        988
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 114,
+      "current_stake_sol": 82239.3384,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "J6KaKtLRj7eQGuVVL2CAz1AS9kDxsrmej9QbYkEtsiAD",
+      "validator_identity": "5ghoFEVrsXeAPB6SUmBpZ2xq3KvHEjNMeSaBnxEBXkHV",
+      "severity": "soft",
+      "slashed_lamports": 1362699778,
+      "slashed_sol": 1.3627,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1061
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1061,
+      "last_slashed_epoch": 1061,
+      "slashed_epochs": [
+        1061
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 41,
+      "current_stake_sol": 1472.9925,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "sagasJDjjAHND4hien3bbo5xXkzCT5Ss6nKjyUJ45aw",
+      "validator_identity": "SaGAgdkowooXBrHihpmE8gsjf1dUG7n5SqnyJxYFnXJ",
+      "severity": "soft",
+      "slashed_lamports": 1254615471,
+      "slashed_sol": 1.2546,
+      "event_count": 4,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          999,
+          1000,
+          1001,
+          1002
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 999,
+      "last_slashed_epoch": 1002,
+      "slashed_epochs": [
+        999,
+        1000,
+        1001,
+        1002
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 100,
+      "current_stake_sol": 92799.5706,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "89DXJe6XTDASsmyXJoPyRetLq1csRj9N2Bwn67fNvYGt",
+      "validator_identity": "5fSQdv4zsAJNx6RKpGho6sL6rY6a8nziaqcmwaRJB9NE",
+      "severity": "soft",
+      "slashed_lamports": 1254539916,
+      "slashed_sol": 1.2545,
+      "event_count": 2,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1050,
+          1051
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1050,
+      "last_slashed_epoch": 1051,
+      "slashed_epochs": [
+        1050,
+        1051
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 51,
+      "current_stake_sol": 113023.8441,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "mnvkHm47ZmRKoSWuQZAfXLRiDPiKCq8PWkMWrp1Wwqe",
+      "validator_identity": "grptonHnt7YSmJokGK9TJJTBXDT8ca4LSWMHCCfzzPa",
+      "severity": "soft",
+      "slashed_lamports": 1173954827,
+      "slashed_sol": 1.174,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1099
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1099,
+      "last_slashed_epoch": 1099,
+      "slashed_epochs": [
+        1099
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 3,
+      "current_stake_sol": 296992.6546,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "D3QPJm7BDzzPeRG51YZSEz3LfV7GvFNu9NkcibzURxuj",
+      "validator_identity": "3s97yjq2MhoPVPC3U9VeE3Z5S643Pweovg88ysvrQPw5",
+      "severity": "soft",
+      "slashed_lamports": 1153595134,
+      "slashed_sol": 1.1536,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1006
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1006,
+      "last_slashed_epoch": 1006,
+      "slashed_epochs": [
+        1006
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 96,
+      "current_stake_sol": 211862.4031,
+      "commission_pct": 0,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "6SF5cmEXFFEmnFd5BwM4J6NkZhh3WfPkgmqdoAGjLLPX",
+      "validator_identity": "7Nn8qBJey7vXtVFMNBbbuN8UkujU8Y6nWzbHVGuf49yV",
+      "severity": "soft",
+      "slashed_lamports": 1139247957,
+      "slashed_sol": 1.1392,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1061
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1061,
+      "last_slashed_epoch": 1061,
+      "slashed_epochs": [
+        1061
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 41,
+      "current_stake_sol": 83912.7744,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "3vwstewNgWAwN2uyuJduoZVVhmiwvAbwCxrjeJG6bASy",
+      "validator_identity": "MBVyz9s72WSfUmbr1S8fgHjDJQkPs1Q4Wxi6A2Mees9",
+      "severity": "soft",
+      "slashed_lamports": 1092936061,
+      "slashed_sol": 1.0929,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1016
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1016,
+      "last_slashed_epoch": 1016,
+      "slashed_epochs": [
+        1016
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 86,
+      "current_stake_sol": 180062.2933,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "8zuMRTXThoPTTPLLvaiKiJshLLCqGMt9BdRjjCL19xBc",
+      "validator_identity": "4k6wgP5WPBKQpsFGtzuXNrjcTE2fKWLj17nDvFeG5zSF",
+      "severity": "soft",
+      "slashed_lamports": 816211033,
+      "slashed_sol": 0.8162,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1063
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1063,
+      "last_slashed_epoch": 1063,
+      "slashed_epochs": [
+        1063
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 39,
+      "current_stake_sol": 310042.0991,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "647eBPzfDqmSVEg5cQofnjzeFr7PfwvHcDEcb22JWA5X",
+      "validator_identity": "BCJN2vZFAHDYmufBDcbD5UAQHSyerXfc6UQkgX3mSWuh",
+      "severity": "soft",
+      "slashed_lamports": 739571817,
+      "slashed_sol": 0.7396,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1058
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1058,
+      "last_slashed_epoch": 1058,
+      "slashed_epochs": [
+        1058
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 44,
+      "current_stake_sol": 93438.9219,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "9FZWpUMfXZ3993g2BfqSFg7xcx9iUCxQwKeYzr2WQCM1",
+      "validator_identity": "BuonuQoAR74GoMwCFhxKWVWWSGGt2wfbNmQ3cizaJ97G",
+      "severity": "soft",
+      "slashed_lamports": 728821265,
+      "slashed_sol": 0.7288,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1016
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1016,
+      "last_slashed_epoch": 1016,
+      "slashed_epochs": [
+        1016
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 86,
+      "current_stake_sol": 98603.1771,
+      "commission_pct": 5,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "PineDoC593nrX16W8ZLWfF5Evb6otv7fRfZMLjPAHe3",
+      "validator_identity": "Pid6HQnMCFb9izqX9i7X6ePdUPieGmjHoPxC1Jfooix",
+      "severity": "soft",
+      "slashed_lamports": 715196637,
+      "slashed_sol": 0.7152,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1010
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1010,
+      "last_slashed_epoch": 1010,
+      "slashed_epochs": [
+        1010
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 92,
+      "current_stake_sol": 192263.4182,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "EtMSc3MvcDXUr6ChK5GxyFVwTxYA3zqP5XzjE9jwKvSV",
+      "validator_identity": "EBk678aQvc3cUkfGyoehfw21JQfJXjmWuBeopYc89RSV",
+      "severity": "soft",
+      "slashed_lamports": 591674227,
+      "slashed_sol": 0.5917,
+      "event_count": 4,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          998,
+          999,
+          1000,
+          1001
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 998,
+      "last_slashed_epoch": 1001,
+      "slashed_epochs": [
+        998,
+        999,
+        1000,
+        1001
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 101,
+      "current_stake_sol": 113446.8534,
+      "commission_pct": 5,
+      "last_vote_slot": 476904694,
+      "is_active": true
+    },
+    {
+      "vote_account": "5AC692spnjbegP7ttCXJEzUe8S81sLYsqJd8Ae6Zv1xU",
+      "validator_identity": "AS4i8EXUZnPbmNT5ZXmoTEbrXQrbFoReiWwwFB43Ds5z",
+      "severity": "hard",
+      "slashed_lamports": 54501566,
+      "slashed_sol": 0.0545,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          841
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 841,
+      "last_slashed_epoch": 841,
+      "slashed_epochs": [
+        841
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 261,
+      "current_stake_sol": 9407.8044,
+      "commission_pct": 100,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "EogKVYgic8LKAuV1kR9nRqJaS5zpwCvSMfqoehzmAMpK",
+      "validator_identity": "6BXRXxGPwyYrCAq62oepqen2UTjwqqJ6jZHnoZTvTyvF",
+      "severity": "hard",
+      "slashed_lamports": 27253364,
+      "slashed_sol": 0.0273,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": 89095.8949,
+      "commission_pct": 0,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "QodirbUG8AZQBWpHhPJPfjj1xg4AaQUZCVVtwT8YfPi",
+      "validator_identity": "UZBmptMjMSQEPKm4WyUkJeAuvZSqTuNK3cQCKFqJcXT",
+      "severity": "hard",
+      "slashed_lamports": 14867716,
+      "slashed_sol": 0.0149,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          836
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 836,
+      "last_slashed_epoch": 836,
+      "slashed_epochs": [
+        836
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 266,
+      "current_stake_sol": 25045.0124,
+      "commission_pct": 99,
+      "last_vote_slot": 476904701,
+      "is_active": true
+    },
+    {
+      "vote_account": "GhBWWed6j9tXLEnKiw9CVDHyQCYunAVGnssrbYxbBmFm",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 310042641065,
+      "slashed_sol": 310.0426,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "4jx1b7HCN9nCxygP3hruC85BxcYndhxby4hkNexuHvxT",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 270133346107,
+      "slashed_sol": 270.1333,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "2qD6yvLwy3ckWxsS1iQwrkCjLgcvH1u9PLu5m9KRRn5x",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 255525410175,
+      "slashed_sol": 255.5254,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "D5f7o3RH7wCqPRg4RCEiDfoNPFXGw1iJCnZJ1r2aktQB",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 201093588407,
+      "slashed_sol": 201.0936,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "36ExtPWGy6yWfiVTpBt3R2qNATHJFvrcDJqEAMMwqkvh",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 201015996416,
+      "slashed_sol": 201.016,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "5wZc6LkEaFTPi1Bi3kaEB5DEqmWKtmEWgXKR5RTZJ89f",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 200804369671,
+      "slashed_sol": 200.8044,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "7wEZ2S26s5dvEM3h87pp1KyrEfpUJKXr6GZ9ntvmv122",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 200360460886,
+      "slashed_sol": 200.3605,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "DDNbTVcWEFmCGP8yFbGdTWsB8evcF2Hcc2gSN9bFqudn",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 200215013796,
+      "slashed_sol": 200.215,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "f4ucVoumj9DJ4Ab5rtpVpwQUS2m4798JZT1HUmEq86q",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 199377914327,
+      "slashed_sol": 199.3779,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "1CsAW6GED6KuxT6XY7V2mSWtykPueF4CigpVhYapHXm",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 198453073500,
+      "slashed_sol": 198.4531,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "3yNMX6UpPT3dRSkxKGMc5Vki3j4CvbvHPLe6Wmr4rXSX",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 196522339477,
+      "slashed_sol": 196.5223,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "9KV7keQVrYdB8fEbnQLNNbx5wbnWNLT1FvRcBVTewYYx",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 191354730251,
+      "slashed_sol": 191.3547,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "2hcC4jcHk99ozzhiMXNSeqN55LkywXrnYG3wRTfgYTtg",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 189237687275,
+      "slashed_sol": 189.2377,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "9jmvcGEGNq83FqzJrRVHoRX6sDc3MFbg8PeKyCGwzKgm",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 184130850681,
+      "slashed_sol": 184.1309,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "8mzuvcZsWFgvG78fCC8ECwwyrSpMRN7rTLhBmGyaeoap",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 182894486185,
+      "slashed_sol": 182.8945,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "7cPztttFu6zHWvHqnGPRhxvGrmoMdzm75Lsn2yTbHbi2",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 174339906508,
+      "slashed_sol": 174.3399,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "FEnfQxYvCDTCX6KXssDJaNoS7E1CgCnTUQEGpd6mFVhj",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 174015858525,
+      "slashed_sol": 174.0159,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "A1taSaBJrLMrqfWsPESYDujnZv5yD7bF35LjXoyNXhzN",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 169915925398,
+      "slashed_sol": 169.9159,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "HAK7iPgQTFwqEzPfVrRDbG5epFdk1dsA9qQexytsDoes",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 167049271164,
+      "slashed_sol": 167.0493,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "FPjq7vB2V3TiseJJSPsp47UWSfT4AwvKjiU7GEro7bX9",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 166605040263,
+      "slashed_sol": 166.605,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "DUCKsGEPEdNv9QeskPNwoJdWgAXjxUFrkNDEKjAnLWyY",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 161742369788,
+      "slashed_sol": 161.7424,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "9fgw3MScN9xDUTLZJaiqTBF9BmoASJGWmJCdUKSjzsXs",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 161035312544,
+      "slashed_sol": 161.0353,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "2NS9Jo3WJvxz6K1vnMdFVsVQXBLZZounC5w8n8AEHDCy",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 160750132516,
+      "slashed_sol": 160.7501,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "2sWtnefPHSWVX1g3rAVBCwjLxRAKWqrUdMSTSHEccQmt",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 160689610441,
+      "slashed_sol": 160.6896,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "2Gife8andd4BkEbT5CncpriPxmQYqbspDh8cXkN6RUSH",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 152067040620,
+      "slashed_sol": 152.067,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "D3wscqsBCJGFzzoB7dB7wQfJzSEFVzu8Rxugfnfk7rdm",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 130219133366,
+      "slashed_sol": 130.2191,
+      "event_count": 7,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          962,
+          965,
+          966,
+          996,
+          1006,
+          1031
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 1031,
+      "slashed_epochs": [
+        960,
+        962,
+        965,
+        966,
+        996,
+        1006,
+        1031
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 71,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "773eL4qyoHUi6s3pWWEWTnaYXELNs4nY5deMevpSF5YE",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 128195642752,
+      "slashed_sol": 128.1956,
+      "event_count": 8,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          966,
+          967,
+          975,
+          976,
+          978,
+          979,
+          980,
+          981
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 966,
+      "last_slashed_epoch": 981,
+      "slashed_epochs": [
+        966,
+        967,
+        975,
+        976,
+        978,
+        979,
+        980,
+        981
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 121,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "GZw27T4rCYcmzVG8tYqkQ29Hw2Gg4oQ3Z7PtqoQ5TmoV",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 125684189018,
+      "slashed_sol": 125.6842,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "GioetmC79nLRnN7VDfHaq8coWAEFPJKu9py59uUqdV5U",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 124537386689,
+      "slashed_sol": 124.5374,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "FFtxperdjsVboFKQdXgsyat8gvuAi87Y8arFTh7f5w33",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 120392954242,
+      "slashed_sol": 120.393,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "AJTwC1Y3e7DRXPij3ZehavvugoL5hUfW6vhQzeYYu2JC",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 120099565803,
+      "slashed_sol": 120.0996,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "FrZFg51tqjvreAsWrzCkhL77cRR2xmhTWCUA4s9T5Kcb",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 118857742521,
+      "slashed_sol": 118.8577,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "DM8eVQwKYpFUq4MAC1XEeZMjV4T34LfvGkK9vca55GaY",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 105217161630,
+      "slashed_sol": 105.2172,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "AjdEzodq5LpRA63AtQaiHyTLDfjTkr6csrtYWiSDPjaK",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 101597722179,
+      "slashed_sol": 101.5977,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "Cn9bZCGSYN57GsTfJ5YLCy8HMejHZqrBQkv99eusJtEH",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 100891290777,
+      "slashed_sol": 100.8913,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "EArQ62dRx9zo2XUK6iBnGjsR8zjgRbFom47QrD8jnmQk",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 100335376863,
+      "slashed_sol": 100.3354,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          829
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 829,
+      "last_slashed_epoch": 829,
+      "slashed_epochs": [
+        829
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 273,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "5cwxevV9u1poNgfc1tKxMfEGX4oKt1DZNSHg48Umubm3",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 90748487711,
+      "slashed_sol": 90.7485,
+      "event_count": 13,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          962,
+          965,
+          966,
+          967,
+          980,
+          983,
+          985,
+          987,
+          989,
+          1014,
+          1036,
+          1038
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 1038,
+      "slashed_epochs": [
+        960,
+        962,
+        965,
+        966,
+        967,
+        980,
+        983,
+        985,
+        987,
+        989,
+        1014,
+        1036,
+        1038
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 64,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "7sBYPueerpq3kKjmuimJkGr7jmiM8ZZ74pXPMEcBSxo5",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 88569309164,
+      "slashed_sol": 88.5693,
+      "event_count": 5,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          961,
+          962,
+          965,
+          966
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 966,
+      "slashed_epochs": [
+        960,
+        961,
+        962,
+        965,
+        966
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 136,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "EGg6LTZDgV9CgpPZnpTTzmebSSyaH91cQ2eoiDxiJPvm",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 85955393706,
+      "slashed_sol": 85.9554,
+      "event_count": 10,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          962,
+          963,
+          965,
+          966,
+          967,
+          971,
+          973,
+          974,
+          975
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 975,
+      "slashed_epochs": [
+        960,
+        962,
+        963,
+        965,
+        966,
+        967,
+        971,
+        973,
+        974,
+        975
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 127,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "CdVHBthnsGiEX53cAG2cHrwsfZseUsQNYTm6By6qno4f",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 79728117349,
+      "slashed_sol": 79.7281,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          825
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 825,
+      "last_slashed_epoch": 825,
+      "slashed_epochs": [
+        825
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 277,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "H7JJ6aE73ufbUuDCZSQMxguQsj28XHe4VQyMk2hsVGoo",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 75266443843,
+      "slashed_sol": 75.2664,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "yrfQfUfsZechz1zqQyTRRz43czTZQidcrm4SNVWiDPi",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 69500884734,
+      "slashed_sol": 69.5009,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "D8aGMETy3q6ymADJs7YS81QY2qTQmptVox3iCfGDgSTA",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 62969577500,
+      "slashed_sol": 62.9696,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          807
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 807,
+      "last_slashed_epoch": 807,
+      "slashed_epochs": [
+        807
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 295,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "4v2os15BGgAnqiy76YvPmAywp5xKh9jfBPfnQGzUVc9c",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 54285758958,
+      "slashed_sol": 54.2858,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          808
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 808,
+      "last_slashed_epoch": 808,
+      "slashed_epochs": [
+        808
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 294,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "5eJQDSbgTZSEmH3zSWDEdAKgjavUUn9BkouCFNLz1x93",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 34324031244,
+      "slashed_sol": 34.324,
+      "event_count": 7,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          964,
+          965,
+          966,
+          967,
+          968,
+          969,
+          970
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 964,
+      "last_slashed_epoch": 970,
+      "slashed_epochs": [
+        964,
+        965,
+        966,
+        967,
+        968,
+        969,
+        970
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 132,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "4FsAxdHQ6HmFrDD7yCwsKNApuA67QYSCMoLAy3NfySxJ",
+      "validator_identity": null,
+      "severity": "soft",
+      "slashed_lamports": 29003433287,
+      "slashed_sol": 29.0034,
+      "event_count": 12,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          960,
+          964,
+          965,
+          966,
+          967,
+          968,
+          973,
+          974,
+          975,
+          976,
+          977,
+          978
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 960,
+      "last_slashed_epoch": 978,
+      "slashed_epochs": [
+        960,
+        964,
+        965,
+        966,
+        967,
+        968,
+        973,
+        974,
+        975,
+        976,
+        977,
+        978
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 124,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
+      "is_active": false
+    },
+    {
+      "vote_account": "LvmTxRZAwJBtPuTSWU25UQBQu9N8TnsJJDemusfDDXB",
+      "validator_identity": null,
+      "severity": "hard",
+      "slashed_lamports": 25566613562,
+      "slashed_sol": 25.5666,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BlacklistPenalty": [
+          825
+        ]
+      },
+      "reasons": [
+        "BlacklistPenalty"
+      ],
+      "first_slashed_epoch": 825,
+      "last_slashed_epoch": 825,
+      "slashed_epochs": [
+        825
+      ],
+      "still_blacklisted": false,
+      "epochs_since_last_slash": 277,
+      "current_stake_sol": null,
+      "commission_pct": null,
+      "last_vote_slot": null,
       "is_active": false
     },
     {
@@ -3167,7 +3171,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3206,8 +3210,8 @@
         1025
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 76,
-      "current_stake_sol": 34865.1969,
+      "epochs_since_last_slash": 77,
+      "current_stake_sol": 34773.411,
       "commission_pct": 0,
       "last_vote_slot": 475199999,
       "is_active": false
@@ -3233,7 +3237,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3260,7 +3264,7 @@
         807
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
+      "epochs_since_last_slash": 295,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3287,7 +3291,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3314,7 +3318,7 @@
         808
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 293,
+      "epochs_since_last_slash": 294,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3345,7 +3349,7 @@
         999
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 102,
+      "epochs_since_last_slash": 103,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3372,7 +3376,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3405,7 +3409,7 @@
         963
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 138,
+      "epochs_since_last_slash": 139,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3432,7 +3436,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3459,7 +3463,7 @@
         807
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
+      "epochs_since_last_slash": 295,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3508,8 +3512,8 @@
         986
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 115,
-      "current_stake_sol": 29212.08,
+      "epochs_since_last_slash": 116,
+      "current_stake_sol": 249.2342,
       "commission_pct": 0,
       "last_vote_slot": 475735457,
       "is_active": false
@@ -3535,7 +3539,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3570,7 +3574,7 @@
         969
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 132,
+      "epochs_since_last_slash": 133,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3604,7 +3608,7 @@
         1050
       ],
       "still_blacklisted": true,
-      "epochs_since_last_slash": 51,
+      "epochs_since_last_slash": 52,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3631,7 +3635,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3674,7 +3678,7 @@
         976
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 125,
+      "epochs_since_last_slash": 126,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3701,7 +3705,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3730,7 +3734,7 @@
         983
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 118,
+      "epochs_since_last_slash": 119,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3761,7 +3765,7 @@
         982
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 119,
+      "epochs_since_last_slash": 120,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3788,7 +3792,7 @@
         807
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 294,
+      "epochs_since_last_slash": 295,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3819,7 +3823,7 @@
         985
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 116,
+      "epochs_since_last_slash": 117,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3846,8 +3850,8 @@
         1061
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 40,
-      "current_stake_sol": 664.4506,
+      "epochs_since_last_slash": 41,
+      "current_stake_sol": 665.4539,
       "commission_pct": 0,
       "last_vote_slot": 476055053,
       "is_active": false
@@ -3873,7 +3877,7 @@
         825
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 276,
+      "epochs_since_last_slash": 277,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3900,7 +3904,7 @@
         946
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 155,
+      "epochs_since_last_slash": 156,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3927,7 +3931,7 @@
         841
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 260,
+      "epochs_since_last_slash": 261,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3954,7 +3958,7 @@
         841
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 260,
+      "epochs_since_last_slash": 261,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -3981,7 +3985,7 @@
         841
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 260,
+      "epochs_since_last_slash": 261,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
@@ -4008,7 +4012,7 @@
         841
       ],
       "still_blacklisted": false,
-      "epochs_since_last_slash": 260,
+      "epochs_since_last_slash": 261,
       "current_stake_sol": null,
       "commission_pct": null,
       "last_vote_slot": null,
