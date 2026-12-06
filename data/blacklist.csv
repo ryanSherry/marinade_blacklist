@@ -1,6 +1,3 @@
 severity,vote_account,validator_identity,still_blacklisted,is_active,current_stake_sol,commission_pct,slashed_sol,slashed_lamports,event_count,first_slashed_epoch,last_slashed_epoch,epochs_since_last_slash,last_vote_slot,reasons
-soft,i6PZjkPHGYmPfPE8LsJuLn5huZyusXhmysiDiHGPjxb,5marvipGzf98hxnoJFXsZbGHSXcEQ3yRGJ4ps7D3V4ou,True,True,178950.176,5,64.8186,64818600015,13,960,1105,0,478275657,BondRiskFee
-soft,BBzWbWp6WzmoMMCKrHhcAnqSWYdFqVLyn6qNebcX44yo,Je6ckvDiPr7zKz49JVXFuhXRFLS3W57WnksbS2G8tbP,True,True,300064.3664,0,28.2252,28225226012,4,1068,1105,0,478275657,BondRiskFee
-soft,242yMU95HFBsubQPoHc4yv4gcbmYSyUUHSFzbGDt6RYt,2T9NfUEDBcFUGGX3GgguMboJaGTe9eZMGemptqXMnvzR,True,True,197093.9169,0,24.3978,24397826507,4,1059,1105,0,478275657,BondRiskFee
-soft,2wUhcnViyzstvWmk7NAboKtjbFbqJPo4BvFBV37dacLc,HnwMGBAw5PxaX56eSYc969MorEy2NzEMPLkmBkdnJmeq,True,True,167456.6434,5,12.8852,12885211749,10,995,1105,0,478275657,BondRiskFee
-hard,EogKVYgic8LKAuV1kR9nRqJaS5zpwCvSMfqoehzmAMpK,6BXRXxGPwyYrCAq62oepqen2UTjwqqJ6jZHnoZTvTyvF,True,True,72197.8623,0,5.9196,5919612192,3,829,1105,0,478275657,"BlacklistPenalty,BondRiskFee"
+soft,2wUhcnViyzstvWmk7NAboKtjbFbqJPo4BvFBV37dacLc,HnwMGBAw5PxaX56eSYc969MorEy2NzEMPLkmBkdnJmeq,True,True,167456.6434,5,14.6637,14663748806,11,995,1106,0,478292381,BondRiskFee
+hard,EogKVYgic8LKAuV1kR9nRqJaS5zpwCvSMfqoehzmAMpK,6BXRXxGPwyYrCAq62oepqen2UTjwqqJ6jZHnoZTvTyvF,True,True,72197.8623,0,8.4176,8417578410,4,829,1106,0,478292381,"BlacklistPenalty,BondRiskFee"
