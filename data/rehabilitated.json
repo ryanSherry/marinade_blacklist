@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:03:00Z",
+  "generated_at": "2026-12-06T11:02:56Z",
   "source": "https://validator-bonds-api.marinade.finance/protected-events",
   "count": 42,
   "note": "Active validators that were slashed in the past but are NOT in Marinade's latest enforcement batch \u2014 effectively removed from active blacklist by Marinade.  These are NOT in blacklist.json \u2014 they show here so consumers can still see who has a past offense even though they're not currently enforced against.",
@@ -33,7 +33,7 @@
       "epochs_since_last_slash": 112,
       "current_stake_sol": 354594.4209,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -78,7 +78,7 @@
       "epochs_since_last_slash": 5,
       "current_stake_sol": 288433.9495,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -127,7 +127,7 @@
       "epochs_since_last_slash": 23,
       "current_stake_sol": 303569.93,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157736,
       "is_active": true
     },
     {
@@ -154,7 +154,7 @@
       "epochs_since_last_slash": 298,
       "current_stake_sol": 58244.1222,
       "commission_pct": 100,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -181,7 +181,7 @@
       "epochs_since_last_slash": 298,
       "current_stake_sol": 13047.5774,
       "commission_pct": 100,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -226,7 +226,7 @@
       "epochs_since_last_slash": 65,
       "current_stake_sol": 658.7763,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -253,7 +253,7 @@
       "epochs_since_last_slash": 159,
       "current_stake_sol": 489313.0904,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -286,7 +286,7 @@
       "epochs_since_last_slash": 5,
       "current_stake_sol": 435040.6585,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -313,7 +313,7 @@
       "epochs_since_last_slash": 159,
       "current_stake_sol": 145356.991,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157736,
       "is_active": true
     },
     {
@@ -352,7 +352,7 @@
       "epochs_since_last_slash": 119,
       "current_stake_sol": 159072.7229,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -429,7 +429,7 @@
       "epochs_since_last_slash": 1,
       "current_stake_sol": 31120.6367,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -462,7 +462,7 @@
       "epochs_since_last_slash": 107,
       "current_stake_sol": 115576.0088,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -519,7 +519,7 @@
       "epochs_since_last_slash": 100,
       "current_stake_sol": 178184.3683,
       "commission_pct": 5,
-      "last_vote_slot": 478140866,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -564,7 +564,7 @@
       "epochs_since_last_slash": 31,
       "current_stake_sol": 140159.8371,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -591,7 +591,7 @@
       "epochs_since_last_slash": 87,
       "current_stake_sol": 516279.2877,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -634,7 +634,7 @@
       "epochs_since_last_slash": 24,
       "current_stake_sol": 79978.6821,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -693,7 +693,7 @@
       "epochs_since_last_slash": 2,
       "current_stake_sol": 151713.5041,
       "commission_pct": 0,
-      "last_vote_slot": 478140866,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -728,7 +728,7 @@
       "epochs_since_last_slash": 7,
       "current_stake_sol": 70803.628,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -787,7 +787,7 @@
       "epochs_since_last_slash": 50,
       "current_stake_sol": 113900.2705,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -814,7 +814,7 @@
       "epochs_since_last_slash": 145,
       "current_stake_sol": 121408.7092,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -853,7 +853,7 @@
       "epochs_since_last_slash": 96,
       "current_stake_sol": 151962.7021,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -880,7 +880,7 @@
       "epochs_since_last_slash": 5,
       "current_stake_sol": 224347.9948,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -919,7 +919,7 @@
       "epochs_since_last_slash": 120,
       "current_stake_sol": 178666.0801,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -954,7 +954,7 @@
       "epochs_since_last_slash": 141,
       "current_stake_sol": 130529.7976,
       "commission_pct": 0,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157736,
       "is_active": true
     },
     {
@@ -985,7 +985,7 @@
       "epochs_since_last_slash": 100,
       "current_stake_sol": 166610.9624,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157736,
       "is_active": true
     },
     {
@@ -1012,7 +1012,7 @@
       "epochs_since_last_slash": 31,
       "current_stake_sol": 49360.4664,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -1039,7 +1039,7 @@
       "epochs_since_last_slash": 84,
       "current_stake_sol": 109199.6777,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1066,7 +1066,7 @@
       "epochs_since_last_slash": 145,
       "current_stake_sol": 114134.22,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1093,7 +1093,7 @@
       "epochs_since_last_slash": 117,
       "current_stake_sol": 80881.955,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1126,7 +1126,7 @@
       "epochs_since_last_slash": 103,
       "current_stake_sol": 93260.4253,
       "commission_pct": 5,
-      "last_vote_slot": 478140866,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -1155,7 +1155,7 @@
       "epochs_since_last_slash": 54,
       "current_stake_sol": 110971.1729,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1182,7 +1182,7 @@
       "epochs_since_last_slash": 6,
       "current_stake_sol": 299145.2813,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1209,7 +1209,7 @@
       "epochs_since_last_slash": 99,
       "current_stake_sol": 212882.7106,
       "commission_pct": 0,
-      "last_vote_slot": 478140866,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -1236,7 +1236,7 @@
       "epochs_since_last_slash": 44,
       "current_stake_sol": 61974.1319,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1263,7 +1263,7 @@
       "epochs_since_last_slash": 89,
       "current_stake_sol": 181017.9997,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1290,7 +1290,7 @@
       "epochs_since_last_slash": 42,
       "current_stake_sol": 307693.2467,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1317,7 +1317,7 @@
       "epochs_since_last_slash": 47,
       "current_stake_sol": 97781.0269,
       "commission_pct": 0,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1344,7 +1344,7 @@
       "epochs_since_last_slash": 89,
       "current_stake_sol": 97097.0346,
       "commission_pct": 5,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1371,7 +1371,7 @@
       "epochs_since_last_slash": 95,
       "current_stake_sol": 191867.7849,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157736,
       "is_active": true
     },
     {
@@ -1404,7 +1404,7 @@
       "epochs_since_last_slash": 104,
       "current_stake_sol": 102179.3311,
       "commission_pct": 5,
-      "last_vote_slot": 478140864,
+      "last_vote_slot": 478157738,
       "is_active": true
     },
     {
@@ -1431,7 +1431,7 @@
       "epochs_since_last_slash": 264,
       "current_stake_sol": 9407.8044,
       "commission_pct": 100,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     },
     {
@@ -1458,7 +1458,7 @@
       "epochs_since_last_slash": 269,
       "current_stake_sol": 25030.8263,
       "commission_pct": 99,
-      "last_vote_slot": 478140871,
+      "last_vote_slot": 478157743,
       "is_active": true
     }
   ]
