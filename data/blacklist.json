@@ -1,87 +1,24 @@
 {
-  "generated_at": "2026-12-10T23:03:17Z",
+  "generated_at": "2026-12-11T00:09:28Z",
   "source": "https://validator-bonds-api.marinade.finance/protected-events",
   "methodology": "The currently-enforced Marinade SAM blacklist.  Every validator here is (a) still operational and (b) appears in Marinade's most recent enforcement batch for its reason type.  Validators that Marinade has removed from active enforcement (rehabilitated) drop out of this file automatically \u2014 see rehabilitated.json for those.  Deregistered validators are excluded entirely \u2014 see historical.json for the full audit trail.",
   "epoch_range": [
     807,
-    1109
+    1110
   ],
   "counts": {
-    "total": 4,
+    "total": 3,
     "hard": 1,
-    "soft": 3
+    "soft": 2
   },
   "validators": [
-    {
-      "vote_account": "DPhzpiNGU9C6576uLsNSHmdi2AxwxpjMsRdh2iVC4TPh",
-      "validator_identity": "7Nu9ckgtjobZ3MkbadGFKEvRymYuah9HmcxiUJKMM9NB",
-      "severity": "soft",
-      "slashed_lamports": 18670435078,
-      "slashed_sol": 18.6704,
-      "event_count": 19,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          960,
-          961,
-          962,
-          963,
-          988,
-          989,
-          990,
-          991,
-          1006,
-          1007,
-          1062,
-          1063,
-          1064,
-          1065,
-          1066,
-          1102,
-          1103,
-          1108,
-          1109
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 960,
-      "last_slashed_epoch": 1109,
-      "slashed_epochs": [
-        960,
-        961,
-        962,
-        963,
-        988,
-        989,
-        990,
-        991,
-        1006,
-        1007,
-        1062,
-        1063,
-        1064,
-        1065,
-        1066,
-        1102,
-        1103,
-        1108,
-        1109
-      ],
-      "still_blacklisted": true,
-      "epochs_since_last_slash": 0,
-      "current_stake_sol": 133174.2431,
-      "commission_pct": 5,
-      "last_vote_slot": 479977158,
-      "is_active": true
-    },
     {
       "vote_account": "EogKVYgic8LKAuV1kR9nRqJaS5zpwCvSMfqoehzmAMpK",
       "validator_identity": "6BXRXxGPwyYrCAq62oepqen2UTjwqqJ6jZHnoZTvTyvF",
       "severity": "hard",
-      "slashed_lamports": 12192220323,
-      "slashed_sol": 12.1922,
-      "event_count": 7,
+      "slashed_lamports": 12922980399,
+      "slashed_sol": 12.923,
+      "event_count": 8,
       "epochs_by_reason": {
         "BondRiskFee": [
           1104,
@@ -89,7 +26,8 @@
           1106,
           1107,
           1108,
-          1109
+          1109,
+          1110
         ],
         "BlacklistPenalty": [
           829
@@ -100,7 +38,7 @@
         "BondRiskFee"
       ],
       "first_slashed_epoch": 829,
-      "last_slashed_epoch": 1109,
+      "last_slashed_epoch": 1110,
       "slashed_epochs": [
         829,
         1104,
@@ -108,83 +46,72 @@
         1106,
         1107,
         1108,
-        1109
+        1109,
+        1110
       ],
       "still_blacklisted": true,
       "epochs_since_last_slash": 0,
       "current_stake_sol": 53484.583,
       "commission_pct": 0,
-      "last_vote_slot": 479977163,
-      "is_active": true
-    },
-    {
-      "vote_account": "FwLsjPJdnSiuCvs1NXyR1cV6Sw5GRE6Lj2s1gZ9NNTmv",
-      "validator_identity": "HMWXfjaeSHhww1wvdBhqhHVP9v96mFB4LJ9xP2MXbDGH",
-      "severity": "soft",
-      "slashed_lamports": 8416260055,
-      "slashed_sol": 8.4163,
-      "event_count": 8,
-      "epochs_by_reason": {
-        "BondRiskFee": [
-          978,
-          979,
-          980,
-          982,
-          983,
-          984,
-          985,
-          1109
-        ]
-      },
-      "reasons": [
-        "BondRiskFee"
-      ],
-      "first_slashed_epoch": 978,
-      "last_slashed_epoch": 1109,
-      "slashed_epochs": [
-        978,
-        979,
-        980,
-        982,
-        983,
-        984,
-        985,
-        1109
-      ],
-      "still_blacklisted": true,
-      "epochs_since_last_slash": 0,
-      "current_stake_sol": 118867.2901,
-      "commission_pct": 5,
-      "last_vote_slot": 479977163,
+      "last_vote_slot": 479995676,
       "is_active": true
     },
     {
       "vote_account": "647eBPzfDqmSVEg5cQofnjzeFr7PfwvHcDEcb22JWA5X",
       "validator_identity": "BCJN2vZFAHDYmufBDcbD5UAQHSyerXfc6UQkgX3mSWuh",
       "severity": "soft",
-      "slashed_lamports": 1423159890,
-      "slashed_sol": 1.4232,
-      "event_count": 2,
+      "slashed_lamports": 1971407602,
+      "slashed_sol": 1.9714,
+      "event_count": 3,
       "epochs_by_reason": {
         "BondRiskFee": [
           1058,
-          1109
+          1109,
+          1110
         ]
       },
       "reasons": [
         "BondRiskFee"
       ],
       "first_slashed_epoch": 1058,
-      "last_slashed_epoch": 1109,
+      "last_slashed_epoch": 1110,
       "slashed_epochs": [
         1058,
-        1109
+        1109,
+        1110
       ],
       "still_blacklisted": true,
       "epochs_since_last_slash": 0,
       "current_stake_sol": 71890.0159,
       "commission_pct": 0,
-      "last_vote_slot": 479977163,
+      "last_vote_slot": 479995676,
+      "is_active": true
+    },
+    {
+      "vote_account": "D4Em5FzPmCNTyawCYfk3zLeDTmefk7ZPfdhyJfdjLdcZ",
+      "validator_identity": "LandXx5ebB8Bo1hJXNoUJtju3SM25YJKHUoAmYQU6tJ",
+      "severity": "soft",
+      "slashed_lamports": 213486588,
+      "slashed_sol": 0.2135,
+      "event_count": 1,
+      "epochs_by_reason": {
+        "BondRiskFee": [
+          1110
+        ]
+      },
+      "reasons": [
+        "BondRiskFee"
+      ],
+      "first_slashed_epoch": 1110,
+      "last_slashed_epoch": 1110,
+      "slashed_epochs": [
+        1110
+      ],
+      "still_blacklisted": true,
+      "epochs_since_last_slash": 0,
+      "current_stake_sol": 39578.0498,
+      "commission_pct": 0,
+      "last_vote_slot": 479995676,
       "is_active": true
     }
   ]
